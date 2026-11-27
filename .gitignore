@@ -1,0 +1,18 @@
+# Maven build output
+shopify/target/
+
+# IDE output
+.idea/
+.vscode/
+*.iml
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.json
+!shopify/src/main/resources/*.json.example
+
+# OS files
+.DS_Store
+Thumbs.db
